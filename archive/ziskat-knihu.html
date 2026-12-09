@@ -190,11 +190,117 @@ a:hover{
 .book-cover-image:hover,.book-cover-image:active,.book-cover-image:focus{transform:none !important;box-shadow:none !important;outline:none !important;}
 .book-cover a:hover,.book-cover a:focus,.book-cover a:active{background:transparent !important;box-shadow:none !important;outline:none !important;}
 }
+
+/* COTV - stranka pro zajemce o knihu */
+*,*::before,*::after{box-sizing:border-box}
+.cotv-acquire{max-width:790px;margin:0 auto 60px}
+.cotv-acquire .kicker{font-size:11px;letter-spacing:.19em;text-transform:uppercase;color:#a7a7a7}
+.cotv-acquire h1{font-size:clamp(30px,5vw,47px);line-height:1.2;margin:12px 0 16px}
+.cotv-acquire h2{font-size:clamp(19px,3vw,24px);line-height:1.35;margin:0 0 14px;color:#f0f0f0}
+.cotv-acquire p{margin:0 0 15px}
+.cotv-acquire .intro{font-size:17px;color:#c3c3c3}
+.cotv-acquire .card{background:#191919;border:1px solid #383838;border-radius:6px;padding:28px;margin:26px 0}
+.cotv-acquire .highlight{color:#d5b675;font-size:24px;font-weight:700;margin:12px 0}
+.cotv-acquire .muted{font-size:13px;color:#aaa}
+.cotv-acquire .qr-slot{min-height:205px;border:1px dashed #666;background:#131313;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:22px;color:#aaa;border-radius:5px}
+.cotv-acquire .qr-slot strong{color:#d7d7d7;font-size:15px}
+.cotv-acquire .fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cotv-acquire label{display:block;color:#ddd;font-size:14px;margin-bottom:7px}
+.cotv-acquire input:not([type=checkbox]){width:100%;padding:13px;background:#101010;color:#fff;border:1px solid #5a5a5a;border-radius:4px;font:inherit}
+.cotv-acquire input:focus-visible,.cotv-acquire button:focus-visible,.cotv-acquire a:focus-visible{outline:2px solid #d5b675;outline-offset:3px}
+.cotv-acquire .full{grid-column:1/-1}
+.cotv-acquire .consent{display:flex;gap:10px;align-items:flex-start;margin:18px 0}
+.cotv-acquire .consent input{margin-top:6px}
+.cotv-acquire .consent label{margin:0;font-size:13px;color:#bbb}
+.cotv-acquire button{cursor:pointer;border:1px solid #a98b51;background:#2a251b;color:#f7ebd4;padding:13px 22px;font:inherit;font-weight:700;letter-spacing:.04em;border-radius:4px}
+.cotv-acquire button:hover{background:#403524}
+.cotv-acquire button:disabled{opacity:.65;cursor:wait}
+.cotv-acquire .status{margin-top:18px;padding:15px;border:1px solid #736244;background:#211e17;color:#e8d8b4;border-radius:4px}
+.cotv-acquire .status[hidden]{display:none}
+.cotv-acquire .status.error{border-color:#a95c5c;color:#f0c1c1;background:#2b1919}
+.cotv-acquire .linkbtn{display:inline-block;padding:11px 18px;border:1px solid #666;color:#f1f1f1;text-decoration:none;border-radius:4px}
+.cotv-acquire .linkbtn:hover{background:#292929;text-decoration:none}
+@media(max-width:600px){.cotv-acquire .card{padding:20px}.cotv-acquire .fields{grid-template-columns:1fr}.cotv-acquire .full{grid-column:auto}}
 </style>
 </head>
 <body>
    
-TEST XYZ
+<main class="cotv-acquire">
+  <p class="kicker">Chronicles of the Void · Exkluzivní digitální edice</p>
+  <h1>Kniha Prázdnoty: Archiv</h1>
+  <p class="intro">Chceš nahlédnout do světa, v němž se hranice lidského poznání dotýkají samotné Prázdnoty? Poznej první vydání naší temné sci-fi novely.</p>
+
+  <section class="card" aria-labelledby="support-title">
+    <h2 id="support-title">Podpoř Chronicles of the Void</h2>
+    <p>Pomoz nám rozvíjet temné sci-fi univerzum Chronicles of the Void a jeho další příběhy. Podpoř náš projekt dobrovolným příspěvkem. Jako poděkování podporovatelům nabízíme možnost získat bezplatně exkluzivní digitální vydání <strong>Knihy Prázdnoty: Archiv</strong> s bonusovým obsahem a originálními artworky.</p>
+    <p class="highlight">Doporučený příspěvek: 299 Kč</p>
+    <p><em>Finanční příspěvek je dobrovolný a jeho uhrazení není podmínkou pro získání knihy. Kniha je poskytována bezplatně podle rozhodnutí autora a její zaslání není automaticky zaručeno.</em></p>
+    <p class="muted">Platební údaje budou doplněny před spuštěním podpory.</p>
+  </section>
+
+  <section class="card" aria-labelledby="qr-title">
+    <h2 id="qr-title">Podpora projektu · QR platba</h2>
+    <div class="qr-slot" aria-label="Místo pro budoucí QR platební kód">
+      <strong>PROSTOR PRO PLATEBNÍ QR KÓD</strong>
+      <span>QR platbu CZK a případně SEPA doplníme později.</span>
+      <span class="muted">Platby zatím nejsou aktivní.</span>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="interest-title">
+    <h2 id="interest-title">Máš zájem o první vydání?</h2>
+    <p>Zanech nám své jméno a e-mail. Ozveme se ti s dalšími informacemi o dostupnosti knihy. Odeslání formuláře není objednávkou ani příslibem zaslání PDF.</p>
+    <form id="cotv-interest" action="https://formsubmit.co/chroniclesofthevoid@outlook.com" method="POST">
+      <input type="hidden" name="_subject" value="COTV - Novy zajemce o Knihu Prazdnoty">
+      <input type="hidden" name="_captcha" value="true">
+      <input type="hidden" name="_url" value="https://chroniclesofthevoid.net/archive/ziskat-knihu.html">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="fields">
+        <div><label for="cotv-first">Jméno *</label><input id="cotv-first" name="Jmeno" autocomplete="given-name" maxlength="80" required></div>
+        <div><label for="cotv-last">Příjmení *</label><input id="cotv-last" name="Prijmeni" autocomplete="family-name" maxlength="80" required></div>
+        <div class="full"><label for="cotv-email">E-mailová adresa *</label><input id="cotv-email" type="email" name="email" autocomplete="email" maxlength="254" required></div>
+      </div>
+      <div class="consent"><input type="checkbox" id="cotv-consent" required><label for="cotv-consent">Souhlasím s použitím uvedených údajů pro vyřízení mého zájmu o knihu a odpověď e-mailem. Údaje budou odeslány prostřednictvím služby FormSubmit.</label></div>
+      <button type="submit" id="cotv-submit">ODESLAT ZÁJEM</button>
+      <p id="cotv-status" class="status" role="status" aria-live="polite" hidden></p>
+    </form>
+    <p class="muted" style="margin-top:16px">Kontaktní údaje použijeme k odpovědi na tento dotaz, nikoli k automatickému zasílání reklamních sdělení.</p>
+  </section>
+
+  <section class="card" aria-labelledby="sample-title">
+    <h2 id="sample-title">Než vstoupíš do Prázdnoty…</h2>
+    <p>Přečti si zdarma první kapitoly v naší Facebook skupině a rozhodni se, jestli chceš pokračovat dál.</p>
+    <a class="linkbtn" href="https://www.facebook.com/groups/1792185985616192" target="_blank" rel="noopener noreferrer">PŘEČÍST PRVNÍ KAPITOLY ↗</a>
+  </section>
+  <p><a href="knihaprazdnoty_archiv.html">← Zpět na stránku knihy</a></p>
+</main>
+<script>
+(function(){
+  const form=document.getElementById('cotv-interest');
+  const button=document.getElementById('cotv-submit');
+  const status=document.getElementById('cotv-status');
+  form.addEventListener('submit',async function(event){
+    event.preventDefault();
+    if(!form.reportValidity())return;
+    button.disabled=true;
+    status.hidden=false;
+    status.className='status';
+    status.textContent='Odesíláme tvou zprávu do Prázdnoty…';
+    try{
+      const response=await fetch('https://formsubmit.co/ajax/chroniclesofthevoid@outlook.com',{
+        method:'POST',headers:{'Accept':'application/json'},body:new FormData(form)
+      });
+      const result=await response.json();
+      if(!response.ok || !result.success)throw new Error('Formulář nebyl potvrzen.');
+      status.textContent='Děkujeme za projevený zájem! Zpráva vstoupila do Prázdnoty. Vyčkej na naši odpověď.';
+      form.reset();
+    }catch(error){
+      status.className='status error';
+      status.textContent='Zprávu se nepodařilo potvrdit. Zkus to prosím znovu později.';
+    }finally{button.disabled=false;}
+  });
+})();
+</script>
 
 
 </body>
