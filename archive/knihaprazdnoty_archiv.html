@@ -94,6 +94,61 @@ a:hover{
     color:#c7a86d;
     font-style:italic;
 }
+.cotv-facebook {
+    margin: 35px 0;
+    padding: 28px;
+    background: #161616;
+    border: 1px solid #333;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.cotv-facebook-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #888;
+    margin-bottom: 12px;
+}
+
+.cotv-facebook h3 {
+    font-size: 22px;
+    color: #e5e5e5;
+    margin: 0 0 15px;
+}
+
+.cotv-facebook p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.cotv-facebook-button {
+    display: inline-block;
+    padding: 13px 24px;
+    background: #242424;
+    border: 1px solid #555;
+    color: #fff;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.cotv-facebook-button:hover {
+    background: #333;
+    border-color: #aaa;
+}
+
+@media (max-width: 600px) {
+    .cotv-facebook {
+        padding: 20px 15px;
+    }
+
+    .cotv-facebook h3 {
+        font-size: 19px;
+    }
+}
 .book-description p{
     margin:0 0 1.4em;
 }
@@ -150,7 +205,7 @@ a:hover{
 
 
 <div class="book-cover">
-  <a href="#" title="ZAKOUPIT KNIHU" onclick="alert('Kniha Prázdnoty: Archiv je momentálně v přípravě. Sleduj kapitoly zdarma v naší Facebook skupině, viz. hlavní stránka Chronicles of the Void, odkaz FB ikona vpravo nahoře :)'); return false;" aria-label="Zakoupit Knihu Prázdnoty: Archiv">
+  <a href="#" title="ZÍSKAT KNIHU" onclick="alert('Kniha Prázdnoty: Archiv je momentálně v přípravě. Sleduj kapitoly zdarma v naší Facebook skupině, viz. hlavní stránka Chronicles of the Void, odkaz FB ikona vpravo nahoře :)'); return false;" aria-label="Získat Knihu Prázdnoty: Archiv">
     <img src=' ../assets/artworks/cover.png' class='book-cover-image' alt='Kniha Prázdnoty: Archiv - Sci-fi kronika budoucnosti lidstva' /> 
   </a>  
 </div>
@@ -184,9 +239,32 @@ a:hover{
         </p>
     </main>
 
+
+<div class="cotv-facebook">
+  <div class="cotv-facebook-label">UKÁZKA Z KNIHY</div>
+
+  <h3>Nahlédni do Prázdnoty</h3>
+
+  <p>
+    Než se rozhodneš získat celé vydání, přečti si zdarma
+    první kapitoly Knihy Prázdnoty: Archiv v naší
+    Facebook skupině a poznej svět Chronicles of the Void.
+  </p>
+
+  <a href="https://www.facebook.com/groups/1792185985616192"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="cotv-facebook-button">
+    PŘEČÍST PRVNÍ KAPITOLY ↗
+  </a>
+</div>
+
+
+
+
     <div class="archive-footer">
-        <a href="#" title="ZAKOUPIT KNIHU" class="archive-link" onclick="alert('Kniha Prázdnoty: Archiv je momentálně v přípravě. Sleduj kapitoly zdarma v naší Facebook skupině, viz. hlavní stránka Chronicles of the Void, odkaz FB ikona vpravo nahoře :)'); return false;" aria-label="ZAKOUPIT KNIHU ONLINE ZDE">
-            ZAKOUPIT KNIHU ONLINE ZDE
+        <a href="#" title="ZÍSKAT KNIHU" class="archive-link" onclick="alert('Kniha Prázdnoty: Archiv je momentálně v přípravě. Sleduj kapitoly zdarma v naší Facebook skupině, viz. hlavní stránka Chronicles of the Void, odkaz FB ikona vpravo nahoře :)'); return false;" aria-label="ZÍSKAT KNIHU ONLINE ZDE">
+            ZÍSKAT KNIHU ONLINE ZDE
         </a>
         <a href="../index.html" class="archive-back" aria-label="Vrátit se na hlavní stránku Chronicles of the Void">
             ← Zpět na hlavní stránku
